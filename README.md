@@ -18,12 +18,18 @@
 
 - <b>Tools & environment: </b>Git · Linux · Trello · Android Studio · Visual Studio · NetBeans.
 
-- <b>Professional experience:</b> Currently working at Decathlon Italy, monitoring performance KPIs such as CSAT and SLA.
-
 <br>
+<div align="center">
 <img src="https://imgur.com/8YRit7s.png" alt="Projects" width="170"/>
 <br><br>
+
 <a href="https://github.com/anabertolini-dev/Libft">
   <img src="https://imgur.com/pZsr1a8.png" alt="Libft" width="185"/>
 </a>
+
+<br>
+
+<img src="https://imgur.com/FviC2RT.png" alt="Printf" width="185"/>
+<img src="https://imgur.com/aY6HUGd.png" alt="GetNextLine" width="185"/>
+</div>
 </div>
