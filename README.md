@@ -33,7 +33,7 @@
   <img src="https://imgur.com/Y9shNln.png" alt="Printf" width="185"/>
 </a>
 <a href="https://github.com/anabertolini-dev/GetNextLine">
-  <img src="https://imgur.com/k4d4o7r.png" alt="GetNextLine" width="185"/>
+  <img src="https://imgur.com/8jdf0s8.png" alt="GetNextLine" width="185"/>
 </a>
 <a href="https://github.com/anabertolini-dev/PushSwap">
   <img src="https://imgur.com/TffAGCp.png" alt="PushSwap" width="185"/>
