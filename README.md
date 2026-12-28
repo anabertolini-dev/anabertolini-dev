@@ -23,8 +23,15 @@
 <img src="https://imgur.com/8YRit7s.png" alt="Projects" width="170"/>
 <br><br>
 
+<a href="https://github.com/anabertolini-dev/Piscine">
+  <img src="https://imgur.com/tSEw9W0.png" alt="Piscine" width="185"/>
+</a>
+<a href="https://github.com/anabertolini-dev/PiscineReloaded">
+  <img src="https://imgur.com/6cfEorY.png" alt="PiscineReloaded" width="185"/>
+</a>
+
 <a href="https://github.com/anabertolini-dev/Libft">
-  <img src="https://imgur.com/pZsr1a8.png" alt="Libft" width="185"/>
+  <img src="https://imgur.com/jDAGrf4.png" alt="Libft" width="185"/>
 </a>
 
 <br>
